@@ -1,3 +1,10 @@
+# Table of Content
+[Introduction](#Introduction)
+
+[Content](#Content)
+
+[Picture of Animals](#Picture-of-Animals)
+
 # GitHub Sample Page
 ## Introduction
 Hello!!! This is my first GitHub page.
