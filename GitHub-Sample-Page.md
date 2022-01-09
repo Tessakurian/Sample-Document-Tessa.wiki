@@ -6,4 +6,4 @@ This page is to learn the features of GitHub tool.
 ### Picture of Animals
 ![This is the image of animals](https://github.com/Tessakurian/Sample-Document-Tessa/blob/main/final.jpg)
 ### Email id
-[Send me your mail](mailto:tessakurian@gmail.com)
+[Click here to send a mail](mailto:tessakurian@gmail.com)
