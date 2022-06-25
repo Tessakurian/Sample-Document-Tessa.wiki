@@ -27,6 +27,7 @@ You can now see the result on the display.<br>
 
 <br>
 An image of the calculator application is given below. <br>The digits and operators are highlighted for your reference.
-![This is the image of the Calculator app](https://github.com/Tessakurian/Sample-Document-Tessa/blob/main/Calculator.png)
+
+![The calculator app](https://github.com/Tessakurian/Sample-Document-Tessa/blob/main/Screenshot%202022-06-25%20160311.png)
 
   
