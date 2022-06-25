@@ -18,14 +18,15 @@ Open the Calculator app. You can type 'calculator' in the search box if you do n
 
 ### To add two numbers
 To add two numbers, enter the first number. Now press the plus sign(+) and then enter the second number. After that press the equal to(=) sign at the bottom corner of the application. Now you can see the result on the display. 
-
 For example, to add 23 and 34 
 * press 2 and then 3
 * now press the plus sign(+) 
 * now press 3 and then 4
-* press the equal to(=) sign <br><br>
+* press the equal to(=) sign <br>
 You can now see the result on the display.<br>
-An image of the calculator application is given below. The digits and operators are highlighted for your reference.
+
+<br>
+An image of the calculator application is given below. <br>The digits and operators are highlighted for your reference.
 
 
   
