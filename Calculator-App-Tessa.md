@@ -26,6 +26,6 @@ For example, to add 23 and 34
 * press the equal to(=) sign <br><br>
 You can now see the result on the display.
 
-
+![](https://github.com/Tessakurian/Sample-Document-Tessa/blob/main/final.jpg)
 
   
