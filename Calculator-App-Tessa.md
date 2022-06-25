@@ -27,6 +27,5 @@ For example, to add 23 and 34
 You can now see the result on the display.<br>
 An image of the calculator application is given below. The digits and operators are highlighted for your reference.
 
-[![](https://github.com/Tessakurian/Sample-Document-Tessa/blob/main/final.jpg)](https://github.com/Tessakurian/Sample-Document-Tessa/blob/main/Calculator.png)
 
   
