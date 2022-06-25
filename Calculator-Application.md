@@ -26,7 +26,7 @@ For example, to add 23 and 34
 You can now see the result on the display.<br>
 
 <br>
-An image of the calculator application is given below. <br>The digits and operators are highlighted for your reference.
+An image of the calculator application is given below. <br>The digits and operators are highlighted for your reference.<br>
 
 ![The calculator app](https://github.com/Tessakurian/Sample-Document-Tessa/blob/main/Screenshot%202022-06-25%20160311.png)
 
