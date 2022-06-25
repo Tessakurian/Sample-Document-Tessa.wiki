@@ -17,7 +17,7 @@ The calculator application is used to do mathematical operations such as additio
 Open the Calculator app. You can type 'calculator' in the search box if you do not know the exact location of the calculator. Open the calculator app. You can see digits and some mathematical operators on it.  
 
 ### To add two numbers
-To add two numbers, enter the first number. Now press the plus sign(+) and then enter the second number. After that press the equal to(=) sign at the bottom corner of the application. Now you can see the result on the display. 
+To add two numbers, enter the first number. Now press the plus sign(+) and then enter the second number. After that press the equal to(=) sign at the bottom corner of the application. Now you can see the result on the display. <br>
 For example, to add 23 and 34 
 * press 2 and then 3
 * now press the plus sign(+) 
@@ -27,6 +27,6 @@ You can now see the result on the display.<br>
 
 <br>
 An image of the calculator application is given below. <br>The digits and operators are highlighted for your reference.
-
+![This is the image of the Calculator app](https://github.com/Tessakurian/Sample-Document-Tessa/blob/main/Calculator.png)
 
   
