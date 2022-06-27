@@ -13,6 +13,15 @@ This content will help you to understand the calculator application.
 
 ## Use of Calculator Application
 The calculator application is mainly used to perform mathematical operations such as addition, subtraction, multiplication, and division. Apart from these basic operations, this application can also be used to perform scientific operations such as trigonometric, logarithmic, and exponential functions. 
+The table given below shows the function of some of the buttons in the calculator application.
+Button|Function|
+---|---|
+0,1,2,3,4,5,6,7,8,9|Enters digits from 0 through 9|
++|to perform addition|
+-|to perform subtraction|
+×|to perform multiplication|
+÷|to perform division
+=|performs operations such as addition, subtraction which are already entered
 
 ## How to Open Calculator Application
 
@@ -28,20 +37,10 @@ For example, to add 23 and 34
 You can now see the result on the display.<br>
 
 <br>
-An image of the calculator application is given below. <br>The digits and operators mentioned in the above example are highlighted for your reference.<br>
-
-![The calculator app](https://github.com/Tessakurian/Sample-Document-Tessa/blob/main/Screenshot%202022-06-25%20160311.png)
+An image of the calculator application is given below. <br>The digits and operators mentioned in the above example are highlighted for your reference.<br><br>
 
 
-The table given below shows the function of some of the buttons in the calculator application
-Button|Function|
----|---|
-0,1,2,3,4,5,6,7,8,9|Enters digits from 0 through 9|
-+|to perform addition|
--|to perform subtraction|
-×|to perform multiplication|
-÷|to perform division
-=|performs operations such as addition, subtraction which are already entered
+![The calculator app](https://github.com/Tessakurian/Sample-Document-Tessa/blob/main/calcs.png)
 
 
 ## How to Close Calculator Application
