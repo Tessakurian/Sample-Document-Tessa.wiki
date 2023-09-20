@@ -9,7 +9,7 @@
 [How to Close Calculator Application](#How-to-Close-Calculator-Application)
 
 ## Introduction
-This content will help you to understand the calculator application. 
+This content will help you to understand the calculator application. This content is specifically intended to teach an elderly person how to use the calculator application to add numbers. 
 
 ## Use of Calculator Application
 The calculator application is mainly used to perform mathematical operations such as addition, subtraction, multiplication, and division. Apart from these basic operations, this application can also be used to perform scientific operations such as trigonometric, logarithmic, and exponential functions. 
