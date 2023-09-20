@@ -44,4 +44,4 @@ An image of the calculator application is given below. <br>The digits and operat
 
 
 ## How to Close Calculator Application
-After performing the operation you can remove the calculator application from the screen by pressing the close button (X) located in the upper right corner of the calculator application. 
+After performing the operation you can remove the calculator application from the screen by pressing the close button (X) located at the upper right corner of the calculator application. 
