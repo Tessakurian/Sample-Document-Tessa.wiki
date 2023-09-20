@@ -9,7 +9,7 @@
 ## Introduction
 Hello!!! This is my first GitHub page.
 ## Content
-This page is to learn the features of GitHub tool.
+This page is created to learn the features of GitHub tool.
 ### Picture of Animals
 ![This is the image of animals](https://github.com/Tessakurian/Sample-Document-Tessa/blob/main/final.jpg)
 
