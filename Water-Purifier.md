@@ -4,7 +4,7 @@ The KENT Smart Alkaline Mineral RO Water Purifier provides you with pure water t
 Following are some of the unique and attractive features of KENT Smart Alkaline Mineral RO Water Purifier:
 * Ensures right PH levels in the water
 * Removes dissolved impurities such as arsenic, rust, bacteria and viruses
-* Features Reverse Osmosis membrane which has capillaries as small as 0.0001 micron
+* Features Reverse Osmosis membrane, which has capillaries as small as 0.0001 micron
 * Converts hard water to pure drinking water
 ### Specifications of KENT Smart Alkaline Mineral RO Water Purifier
 |Product|KENT Smart Alkaline Mineral RO Water Purifier|
