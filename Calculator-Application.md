@@ -6,6 +6,8 @@
 
 [How to Open Calculator Application](#How-to-Open-Calculator-Application)
 
+* [To add two numbers](#to-add-two-numbers)
+
 [How to Close Calculator Application](#How-to-Close-Calculator-Application)
 
 ## Introduction
@@ -25,7 +27,7 @@ Button|Function|
 
 ## How to Open Calculator Application
 
-You can type 'calculator' in the search box if you do not know the exact location of the calculator application. Once the calculator application appears on the search window, open it by clicking on it. You can see digits and some mathematical operators on it. 
+You can open the calculator application by clicking on the 'Calculator' application. However, if you do not know the exact location of the calculator application, you can find it by typing 'calculator' in the search box. Once the calculator application appears on the search window, open it by clicking on it. You can see digits and some mathematical operators on it. 
 
 ### To add two numbers
 To add two numbers, enter the first number. Now click on the plus sign(+) and then enter the second number. After that click on the equal to(=) sign at the bottom corner of the application. Now you can see the result on the display. <br>
