@@ -1,4 +1,5 @@
- ## Table of Content
+# Art of Presentation: Enhance Your Dining Experience 
+## Table of Content
 
 [The Art of Presentation](#The-Art-of-Presentation)
 
@@ -10,7 +11,7 @@
 * [Create a Conversation Starter](#Create-a-Conversation-Starter)
 * [Add a Touch of Luxury](#Add-a-Touch-of-Luxury)
 
-[ORITSU Serving Dishes](#ORITSU-Serving-Dishes)
+[ORITSU Serving Dishes to Enhance Dining Experience](#ORITSU-Serving-Dishes-to-enhance-dining-experience)
 
 ## The Art of Presentation
 Are you looking to make a lasting impression on your guests at your next dinner party? If so, consider using luxury serving dishes to elevate the presentation of your food and create a visually appealing dining experience. As the saying goes, “We eat with our eyes first,” and the presentation of your food can greatly impact how it is perceived in terms of taste and quality.
@@ -38,7 +39,7 @@ Unique or unexpected serving dishes can be a conversation starter among guests a
 ### Add a Touch of Luxury
 Serving dishes made from high-quality materials such as porcelain can add a touch of luxury to the table setting and create a memorable dining experience. The ORITSU serving dishes are made using high-quality porcelain material.
 
-## ORITSU Serving Dishes
+## ORITSU Serving Dishes to Enhance Dining Experience
 ORITSU dinner sets are a collection of elegant and high-quality dinnerware that can enhance the dining experience and make a lasting impression on guests. The ORITSU collection features a variety of designs, including classic, contemporary, and intricate patterns, to suit different tastes and occasions.
 
 The ORITSU dinner sets are made from durable materials such as porcelain and are decorated using high-quality pigment colours, gold and platinum. It ensures that they are long-lasting and able to withstand daily use. The sets are also dishwasher-safe, making them easy to clean and maintain.
