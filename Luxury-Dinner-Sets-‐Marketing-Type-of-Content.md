@@ -10,10 +10,10 @@ Luxury dinner sets are usually intended for special occasions. People buy luxury
 Serving dishes can impress guests by elevating the presentation of the food and creating a visually appealing table setting. Here are some ways in which serving dishes can impress guests:
 
 ### Enhance the Presentation
-Serving dishes can enhance the presentation of the food by adding height, texture, and colour to the table. Serving dishes that are unique or visually striking can draw the eye and make the food more appealing. For instance, the luxury dinner sets from QNET have unique and attractive designs that can truly enhance the style of your dining.
+Serving dishes can enhance the presentation of the food by adding height, texture, and colour to the table. Serving dishes that are unique or visually striking can draw the eye and make the food more appealing. For instance, the luxury dinner sets from ORITSU have unique and attractive designs that can truly enhance the style of your dining.
 
 ### Complement the Theme
-Serving dishes can be chosen to complement the theme of the event or the style of the table setting. For example, the bright and colourful luxury dinner sets such as ORITSU Amaryllis and ORITSU Zinnia from QNET are specially designed for festive seasons. These dinner sets contribute a lot to set a festive vibe.
+Serving dishes can be chosen to complement the theme of the event or the style of the table setting. For example, the bright and colourful luxury dinner sets such as ORITSU Amaryllis and ORITSU Zinnia are specially designed for festive seasons. These dinner sets contribute a lot to set a festive vibe.
 
 ### Show Attention to Detail
 Using high-quality serving dishes can show that the host has paid attention to the details of the event and cares about creating a memorable experience for their guests. This impression helps in creating a positive vibe throughout the party.
