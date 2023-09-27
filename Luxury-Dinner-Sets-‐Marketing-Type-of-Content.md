@@ -1,3 +1,17 @@
+# Table of Content
+
+[The Art of Presentation](#The-Art-of-Presentation)
+
+[Elevating the Art of Dining](#Elevating-the-Art-of-Dining)
+
+* [Enhance the Presentation](#Enhance-the-Presentation)
+* [Complement the Theme](#Complement-the-Theme)
+* [Show Attention to Detail](#Show-Attention-to-Detail)
+* [Create a Conversation Starter](#Create-a-Conversation-Starter)
+* [Add a Touch of Luxury](#Add-a-Touch-of-Luxury)
+
+[ORITSU Serving Dishes](#ORITSU-Serving-Dishes)
+
 # The Art of Presentation
 Are you looking to make a lasting impression on your guests at your next dinner party? If so, consider using luxury serving dishes to elevate the presentation of your food and create a visually appealing dining experience. As the saying goes, “We eat with our eyes first,” and the presentation of your food can greatly impact how it is perceived in terms of taste and quality.
 
