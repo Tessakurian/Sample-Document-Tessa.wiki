@@ -1,0 +1,13 @@
+Are you looking for a solution that saves yourself from breathing the polluted air that surrounds you? Are you aware of the fact that the indoor air is more polluted than the outdoor air? You may be spending 90% of your time indoors thinking that the air you breathe in is safe and pollutant free. But, is that the truth? No, because s[tudies show that indoor air pollution can be 10 times worse than outdoor air pollution](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4215499/). <br><br>
+So, how can you protect yourself from the polluted air? We have a solution – the SHARP Zensational Air Purifier! This sophisticated air purifier uses advanced Plasmacluster Ion technology to provide you with clean and safe air. With this air purifier, you no longer need to worry about health issues caused by breathing in polluted air. It protects you and your family from all the harmful substances present in the indoor air.
+## How does the Plasmacluster Ion Technology Works?
+The SHARP Zensational Air Purifier with unique Plasmacluster Ion technology emits positive and negative ions to the indoor air. This process is known as ionisation. The emitted ions attach themselves to the airbourne particles such as dust, allergens and pollutants. This causes them to clump together, making them too heavy to remain suspended in the air. This also makes it easy for the SHARP Zensational Air Purifier to filter these unhealthy airbourne particles from the air, thereby purifying the air.  
+## Salient Features of SHARP Zensational Air Purifier
+Following are some of the salient features that makes this product an exceptional one:
+* The SHARP Zensational Air Purifier comes with an integrated humidifier that helps to keep our skin healthy. This unique feature also makes us less prone to throat infection. 
+* The True HEPA filter is another sophisticated feature that captures 99.97% of particles that are as small as 0.3 microns that pass through it. These particles include pollen, mould, pet dander and dust. 
+* Another attractive feature is the PANDAA filter that neutralises gases and chemical fumes and convert them into harmless gases. 
+* The main attraction of this air purifier is its sophisticated Plasmacluster Ion technology. The high density Plasmacluster Ions can eliminate 29 different types of pathogens present in the air. 
+* Another feature of the SHARP Zensational Air Purifier is its ability to remove clinging odours and bacteria quickly.
+
+In Conclusion, The SHARP Zensational Air Purifier uses advanced technology to protect you and your family from indoor air pollution. 
