@@ -38,9 +38,9 @@ You can open the calculator application by double-clicking on the 'Calculator' a
 To add two numbers, enter the first number. Now click on the plus sign(+) and then enter the second number. After that click on the equal to(=) sign at the bottom corner of the application. Now you can see the result on the display. <br>
 For example, to add 23 and 34 
 * Click on 2 and then 3
-* now Click on the plus sign(+) 
-* now Click on 3 and then 4
-* Click on the equal to(=) sign <br>
+* Click plus sign(+) 
+* Click on 3 and then 4
+* Click equal to(=) sign <br>
 You can now see the result on the display.<br>
 
 <br>
