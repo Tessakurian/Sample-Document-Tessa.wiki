@@ -1,6 +1,6 @@
 ### Navigation
 
-- [[Home](https://chatgpt.com/c/Home)](Home)
+- [Home](https://github.com/Tessakurian/Sample-Document-Tessa/wiki)
 
 ### Software Documentation
 
