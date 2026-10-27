@@ -10,7 +10,7 @@
 
 ### Other Writing Samples
 
-- [Pega CDH's Impact Analyzer](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/Pega-CDHs-Impact-Analyzer-The-Secret-Weapon-of-Modern-Marketing)
+- [Pega CDH's Impact Analyzer](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/Pega-CDH%E2%80%99s-Impact-Analyzer-%E2%80%90-The-Secret-Weapon-of-Modern-Marketing)
 - [Luxury Dinner Sets](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/Luxury-Dinner-Sets-Marketing-Type-of-Content)
 - [Air Purifier Product Introduction](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/SHARP-Launches-Zensational-Air-Purifier-Product-Introduction)
 - [Water Purifier](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/Water-Purifier)
