@@ -13,7 +13,7 @@
 [How to Close Calculator Application](#How-to-Close-Calculator-Application)
 
 ## Introduction
-This content will help you to understand the calculator application. This content is specifically intended **to teach an elderly person** how to use the calculator application to add numbers. 
+Use this guide to open the Calculator app and perform basic arithmetic operations. This content is specifically intended **to teach an elderly person** how to use the calculator application to add numbers. 
 
 ## Use of Calculator Application
 The calculator application is mainly used to perform mathematical operations such as addition, subtraction, multiplication, and division. Apart from these basic operations, this application can also be used to perform scientific operations such as trigonometric, logarithmic, and exponential functions. 
@@ -37,10 +37,10 @@ You can open the calculator application by double-clicking on the 'Calculator' a
 ### To add two numbers
 To add two numbers, enter the first number. Now click on the plus sign(+) and then enter the second number. After that click on the equal to(=) sign at the bottom corner of the application. Now you can see the result on the display. <br>
 For example, to add 23 and 34 
-* Click on 2 and then 3
-* Click plus sign(+) 
-* Click on 3 and then 4
-* Click equal to(=) sign <br>
+1. Click on 2 and then 3
+2. Click plus sign(+) 
+3. Click on 3 and then 4
+4. Click equal to(=) sign <br>
 You can now see the result on the display.<br>
 
 <br>
