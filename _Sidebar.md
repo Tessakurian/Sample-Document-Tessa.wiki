@@ -4,8 +4,8 @@
 
 ### Software Documentation
 
-- [[Calculator Application](https://chatgpt.com/c/Calculator-Application)](Calculator-Application)
-- [[Troubleshooting Guide: File Upload Issues](https://chatgpt.com/c/Troubleshooting-Guide-File-Upload-Issues)](Troubleshooting-Guide-File-Upload-Issues)
+- [Calculator Application](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/Calculator-Application)
+- [Troubleshooting Guide: File Upload Issues](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/Troubleshooting-Guide-File-Upload-Issues)
 
 ### Other Writing Samples
 
