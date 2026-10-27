@@ -8,9 +8,10 @@ This portfolio includes examples of software documentation, product-related cont
 
 ## Software Documentation
 
-Explore my sample user documentation for a calculator application.
+Explore my sample software documentation, including user instructions and troubleshooting guidance.
 
-- [Calculator Application](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/Calculator-Application)
+- [[Calculator Application](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/Calculator-Application)](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/Calculator-Application)
+- [[Troubleshooting Guide: File Upload Issues](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/Troubleshooting-Guide-File-Upload-Issues)](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/Troubleshooting-Guide-File-Upload-Issues)
 
 ## Additional Writing Samples
 
