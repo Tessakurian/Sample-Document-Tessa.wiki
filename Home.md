@@ -12,7 +12,8 @@ Explore my sample software documentation, including user instructions and troubl
 
 - [Calculator Application](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/Calculator-Application)
 
-- [Troubleshooting Guide: File Upload Issues](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/Troubleshooting-Guide-File-Upload-Issues)
+- [Troubleshooting Guide: File Upload Issues](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/Troubleshooting-Guide:-File-Upload-Issues)
+
 
 ## Additional Writing Samples
 
