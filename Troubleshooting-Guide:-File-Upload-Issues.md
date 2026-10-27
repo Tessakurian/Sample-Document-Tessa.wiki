@@ -1,5 +1,3 @@
-# Troubleshooting Guide: File Upload Issues
-
 ## Overview
 
 This guide helps users understand common file upload issues and identify the appropriate next step.
