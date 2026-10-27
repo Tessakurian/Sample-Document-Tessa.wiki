@@ -10,7 +10,7 @@ This portfolio includes examples of software documentation, product-related cont
 
 Explore my sample user documentation for a calculator application.
 
-- [[Calculator Application](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/Calculator-Application)](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/Calculator-Application)
+- [Calculator Application](https://github.com/Tessakurian/Sample-Document-Tessa/wiki/Calculator-Application)
 
 ## Additional Writing Samples
 
