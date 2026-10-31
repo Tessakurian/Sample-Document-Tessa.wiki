@@ -29,7 +29,7 @@ So, to stay competitive, traditional banks can optimize their business process b
 
 Established banks have a significantly larger customer base when compared to fintech start-ups. This allows banks to experiment with new applications on a larger scale. Integrating Pega CDH can enable banks to gather extensive feedback, and analyze performance based on real-world data. Like icing on the cake, Pega CDH has an advanced feature called Impact Analyzer, which monitors the effectiveness of the current strategies and pinpoints areas that need improvement. These innovative features give banks a competitive edge in refining their strategy and offer effectively. 
 
-## Agility and Time-to-Market:
+### ## Agility and Time-to-Market:
 
 Fintechs are known for their agility and speed in bringing innovative solutions to market. Their innovative technology enables them to launch new products and versions quickly, gather market feedback, and enhance their offerings based on short feedback cycles. So, to compete with fintech, banks must be nimble. 
 
